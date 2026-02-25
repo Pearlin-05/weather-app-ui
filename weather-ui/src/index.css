@@ -1,0 +1,144 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Animated Gradient Background */
+body {
+  height: 100vh;
+  background: linear-gradient(-45deg, #1e3c72, #2a5298, #4facfe, #00f2fe);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Main Wrapper */
+.app {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Weather Card */
+.weather-card {
+  width: 380px;
+  padding: 35px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Title */
+.weather-card h1 {
+  font-size: 26px;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Search Section */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-box button {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  background: white;
+  color: #1e3c72;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.search-box button:hover {
+  background: #1e3c72;
+  color: white;
+}
+
+/* Weather Info */
+.weather-info {
+  margin-top: 15px;
+}
+
+.weather-info h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.weather-info h3 {
+  font-size: 48px;
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+.weather-info p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  text-transform: capitalize;
+}
+
+/* Weather Icon */
+.weather-icon {
+  width: 80px;
+  margin: 10px auto;
+}
+
+/* Extra Details */
+.details {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Error */
+.error {
+  color: #ffb3b3;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 450px) {
+  .weather-card {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .weather-info h3 {
+    font-size: 36px;
+  }
+}
